@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Email Preview</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+  <h1>📨 Email Preview</h1>
+
+  <div id="preview-content">
+    <p><strong>Subject:</strong> <span id="subject"></span></p>
+    <p><strong>Preview Text:</strong> <span id="preview"></span></p>
+
+    <div class="email-body">
+      <p><strong>Email Body:</strong></p>
+      <p id="bodyText"></p>
+      <a href="#" class="cta-button" id="ctaBtn">CTA</a>
+    </div>
+  </div>
+
+  <button onclick="downloadPDF()">📥 Download as PDF</button>
+
+  <br><br>
+  <a href="index.html">← Back to Edit</a>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    document.getElementById("subject").textContent = params.get("subject");
+    document.getElementById("preview").textContent = params.get("preview");
+    document.getElementById("bodyText").textContent = params.get("body");
+    document.getElementById("ctaBtn").textContent = params.get("cta");
+
+    function downloadPDF() {
+      const element = document.getElementById("preview-content");
+      html2pdf().from(element).save("email-preview.pdf");
+    }
+  </script>
+</body>
+</html>

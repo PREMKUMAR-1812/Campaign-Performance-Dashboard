@@ -1,0 +1,55 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 30px;
+  background-color: #f7f7f7;
+  color: #333;
+}
+
+h1 {
+  color: #3e64ff;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 5px 0 15px;
+}
+
+.cta-button {
+  background-color: #3e64ff;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  display: inline-block;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+.email-body {
+  background: white;
+  padding: 20px;
+  border: 1px solid #ccc;
+  margin-top: 20px;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  background: #fff;
+  margin-top: 20px;
+}
+
+th {
+  background-color: #3e64ff;
+  color: white;
+}
+
+td, th {
+  border: 1px solid #ddd;
+  text-align: center;
+  padding: 12px;
+}
+
+tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
